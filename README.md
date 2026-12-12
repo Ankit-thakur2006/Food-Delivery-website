@@ -13,7 +13,7 @@ Developed a Food Delivery Website using React.js and Tailwind CSS as a personal 
 - Tailwind CSS
 - 
 -   Live Demo
-  visit Food Delivery Website (https://clinquant-melba-7dacd0.netlify.app/)
+-   visit Food Delivery Website (https://clinquant-melba-7dacd0.netlify.app/)
 
 ## Developer
 Ankit Thakur
